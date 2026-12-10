@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en-MY">
+<head>
+    <!-- Google tag (gtag.js) --> 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-83FCK1KXYZ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-83FCK1KXYZ');
+    </script>
+    <script>
+        window.FontAwesomeConfig = {
+          autoReplaceSvg: 'nest'
+        };
+      </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cross-Border Identity Verification &amp; Authoritative Databases | ChinaKYC</title>
+  <meta name="description" content="Cross-border identity verification needs authoritative database checks beyond biometrics. Explore China KYC five-factor validation, FATF guidance &amp; deepfake risks.">
+  <meta name="keywords" content="cross-border identity verification, China KYC, authoritative database verification, eKYC, digital identity verification, deepfake fraud, identity proofing">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="canonical" href="https://chinakyc.my/articles/cross-border-identity-verification-china-kyc.html">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://chinakyc.my/articles/cross-border-identity-verification-china-kyc.html">
+  <meta property="og:title" content="Why Cross-Border Identity Verification with Authoritative Databases Matters: A China KYC Perspective">
+  <meta property="og:description" content="Cross-border identity verification needs authoritative database checks beyond biometrics. Explore China KYC five-factor validation, FATF guidance &amp; deepfake risks.">
+  <meta property="og:image" content="https://chinakyc.my/articles/images/deepfakes-five-factor-cover.jpg">
+  <meta property="og:site_name" content="ChinaKYC.my">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Why Cross-Border Identity Verification with Authoritative Databases Matters: A China KYC Perspective">
+  <meta name="twitter:description" content="Cross-border identity verification needs authoritative database checks beyond biometrics. Explore China KYC five-factor validation, FATF guidance &amp; deepfake risks.">
+  <meta name="twitter:image" content="https://chinakyc.my/articles/images/deepfakes-five-factor-cover.jpg">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Why Cross-Border Identity Verification with Authoritative Databases Matters: A China KYC Perspective",
+      "description": "Cross-border identity verification needs authoritative database checks beyond biometrics. Explore China KYC five-factor validation, FATF guidance and deepfake risks.",
+      "image": "https://chinakyc.my/articles/images/deepfakes-five-factor-cover.jpg",
+      "datePublished": "2026-12-09",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Banks, fintechs, compliance officers, company secretaries, lawyers"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Info Data Team",
+        "url": "https://infodata.my/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ChinaKYC.my",
+        "url": "https://chinakyc.my/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://chinakyc.my/images/logo.png"
+        }
+      },
+      "mainEntityOfPage": "https://chinakyc.my/articles/cross-border-identity-verification-china-kyc.html"
+    }
+  </script>
+
+  <script>
+    tailwind.config = { theme: { extend: {
+      fontFamily: { display: ['Sora','sans-serif'], sans: ['Inter','sans-serif'] },
+      colors: {
+        ink: { DEFAULT:'#121214', 800:'#1c1c20', 700:'#2a2a30' },
+        seal: { DEFAULT:'#D93A24', dark:'#B22D1A', soft:'#FBE9E5' },
+        paper: { DEFAULT:'#FAF6EF', dark:'#F1EADF' },
+        jade: { DEFAULT:'#0E7C66', soft:'#E2F2EE' },
+        amber: { DEFAULT:'#B7791F', soft:'#FBF0DC' }
+      } } } }
+  </script>
+  <style>
+    html{scroll-behavior:smooth}
+    .bg-grid{background-image:linear-gradient(rgba(18,18,20,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(18,18,20,.06) 1px,transparent 1px);background-size:48px 48px}
+    .bg-grid-dark{background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:48px 48px}
+    .prose-body p{margin-top:1.1rem;line-height:1.8;color:rgba(18,18,20,.75)}
+    section[id^="s-"]{scroll-margin-top:110px}
+    article h2{line-height:1.3;margin-bottom:.25rem}
+    article h3{line-height:1.35}
+    article li,article .font-display{line-height:1.45}
+    article p.font-display{line-height:1.4}
+  </style>
+</head>
+<body class="font-sans bg-paper text-ink antialiased overflow-x-hidden">
+  <header id="header" class="sticky top-0 z-40 bg-paper/90 backdrop-blur border-b border-ink/10">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="https://chinakyc.my/" id="logo" aria-label="ChinaKYC.my home" class="flex items-center">
+        <img src="../images/logo.png" alt="ChinaKYC.my" class="h-16 w-auto mix-blend-multiply" referrerpolicy="no-referrer">
+      </a>
+      <nav aria-label="Primary"
+          class="hidden lg:flex items-center gap-8 text-sm font-medium text-ink/70">
+          <a href="https://infodata.my/kyc-solution" class="hover:text-seal transition-colors">China KYC</a>
+          <a href="https://infodata.my/kyb-solution" class="hover:text-seal transition-colors">China KYB</a>
+          <a href="../blog.html" class="hover:text-seal transition-colors">Blog</a>
+        </nav>
+      <div class="flex items-center gap-3">
+        <a href="https://infodata.my/demo" target="_blank" rel="noopener" class="hidden sm:inline-flex items-center gap-2 bg-ink hover:bg-seal text-paper text-sm font-semibold px-5 py-2.5 rounded-full transition-colors">Book a Demo <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i></a>
+        <button aria-label="Toggle menu" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="lg:hidden w-10 h-10 rounded-full border border-ink/15 flex items-center justify-center"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-ink/10 bg-paper px-6 py-4">
+        <div class="flex flex-col text-sm font-medium">
+          <a href="https://infodata.my/kyc-solution" class="py-3 border-b border-ink/5">China KYC</a>
+          <a href="https://infodata.my/kyb-solution" class="py-3 border-b border-ink/5">China KYB</a>
+          <a href="../blog.html" class="py-3 border-b border-ink/5">Blog</a>
+        </div>
+        <a href="https://infodata.my/demo"
+          target="_blank" rel="noopener"
+          class="mt-3 w-full inline-flex justify-center bg-seal text-white font-semibold py-3 rounded-full">Book
+          a Demo</a>
+      </div>
+  </header>
+
+  <main id="top">
+    <!-- Article hero -->
+    <section id="article-hero" class="relative overflow-hidden bg-grid border-b border-ink/10">
+      <div class="absolute -top-32 -right-32 w-[460px] h-[460px] rounded-full bg-seal/10 blur-3xl"></div>
+      <div class="relative max-w-4xl mx-auto px-6 pt-12 pb-14 lg:pt-16 lg:pb-16">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-sm text-ink/55 mb-8">
+          <a href="../blog.html" class="hover:text-seal inline-flex items-center gap-2"><i class="fa-solid fa-arrow-left text-xs"></i> Blog</a>
+          <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          <span class="text-ink/80">China KYC</span>
+        </nav>
+        <div class="flex flex-wrap items-center gap-3 text-xs font-semibold mb-5">
+          <span class="bg-jade-soft text-jade px-3 py-1 rounded-full">China KYC</span>
+          <span class="bg-white border border-ink/10 text-ink/70 px-3 py-1 rounded-full">Cross-Border eKYC &amp; Identity Proofing</span>
+          <span class="text-ink/50 font-medium"><i class="fa-regular fa-clock mr-1"></i> 7 min read</span>
+        </div>
+        <h1 class="font-display font-bold text-4xl md:text-5xl tracking-tight leading-[1.25]">Why <span class="text-seal">Cross-Border Identity Verification</span> with Authoritative Databases Matters: A China KYC Perspective</h1>
+        <p class="mt-6 text-lg text-ink/65 leading-relaxed">For banks, fintechs, compliance officers, company secretaries and lawyers, combining biometric checks with authoritative database comparison strengthens digital identity assurance.</p>
+        <div class="mt-8 flex items-center gap-3">
+          <div class="w-11 h-11 rounded-full bg-ink text-paper flex items-center justify-center text-xs font-display font-bold">ID</div>
+          <div class="text-sm"><div class="font-semibold">Info Data Team</div><div class="text-ink/50">ChinaKYC.my</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Body -->
+    <div class="max-w-4xl mx-auto px-6 pt-10 pb-14 lg:pb-20">
+      <figure id="cover-figure" class="mb-14 -mt-2">
+        <img src="images/deepfakes-five-factor-cover.jpg" alt="Cross-border identity verification combining biometric checks with authoritative five-factor database comparison" class="w-full aspect-[16/9] object-cover rounded-3xl border border-ink/10" referrerpolicy="no-referrer">
+        <figcaption class="mt-3 text-xs text-ink/50">Combining biometrics with authoritative database validation for stronger cross-border China KYC.</figcaption>
+      </figure>
+
+      <article id="article" class="max-w-3xl mx-auto prose-body">
+        <!-- Introduction -->
+        <section id="s-intro">
+          <h2 class="font-display font-bold text-2xl md:text-3xl tracking-tight">Introduction</h2>
+          <p class="text-lg !text-ink/80">For years, remote onboarding has relied heavily on document verification, facial recognition and liveness detection. These controls remain important, but regulators and standard-setters increasingly emphasise a broader principle: identity verification should be based on reliable, independent and trustworthy sources, not solely on customer-supplied evidence. This is a central theme of the Financial Action Task Force (FATF)'s Guidance on Digital Identity, which discusses how digital identity systems can be used for customer due diligence (CDD) when they are sufficiently reliable and independent.</p>
+          <p>At the same time, Hong Kong regulators have recognised the growing risk of deepfake-enabled fraud. The Hong Kong Monetary Authority (HKMA) has stated that banks face evolving fraud risks from deepfake technology and noted that such attacks increasingly target identity verification solutions deployed by banks.</p>
+          <p>These developments raise an important question:</p>
+
+          <div class="mt-7 bg-seal-soft border-l-4 border-seal rounded-r-2xl p-6 flex gap-4">
+            <i class="fa-solid fa-quote-left text-seal text-xl mt-1"></i>
+            <p class="!mt-0 font-display font-semibold text-xl leading-snug !text-ink">In a world where images, videos and voices can be manipulated, how should institutions verify the identity of cross-border customers?</p>
+          </div>
+
+          <p>For organisations onboarding Chinese customers, one answer lies in combining biometric verification with authoritative database comparison across multiple identity attributes.</p>
+        </section>
+
+        <!-- The Challenge with Biometric-Only Verification -->
+        <section id="s-challenge" class="mt-14">
+          <h2 class="font-display font-bold text-2xl md:text-3xl tracking-tight">The Challenge with Biometric-Only Verification</h2>
+          <p>Many digital onboarding journeys follow a familiar pattern:</p>
+
+          <div class="mt-6 grid sm:grid-cols-2 gap-3">
+            <div class="bg-white border border-ink/10 rounded-xl p-4 flex gap-3 items-center">
+              <span class="w-7 h-7 rounded-full bg-seal-soft text-seal font-display font-bold text-xs flex items-center justify-center shrink-0">1</span>
+              <span class="text-sm font-medium text-ink/85">Customer uploads an identity document.</span>
+            </div>
+            <div class="bg-white border border-ink/10 rounded-xl p-4 flex gap-3 items-center">
+              <span class="w-7 h-7 rounded-full bg-seal-soft text-seal font-display font-bold text-xs flex items-center justify-center shrink-0">2</span>
+              <span class="text-sm font-medium text-ink/85">Customer takes a selfie.</span>
+            </div>
+            <div class="bg-white border border-ink/10 rounded-xl p-4 flex gap-3 items-center">
+              <span class="w-7 h-7 rounded-full bg-seal-soft text-seal font-display font-bold text-xs flex items-center justify-center shrink-0">3</span>
+              <span class="text-sm font-medium text-ink/85">Facial matching is performed.</span>
+            </div>
+            <div class="bg-white border border-ink/10 rounded-xl p-4 flex gap-3 items-center">
+              <span class="w-7 h-7 rounded-full bg-seal-soft text-seal font-display font-bold text-xs flex items-center justify-center shrink-0">4</span>
+              <span class="text-sm font-medium text-ink/85">Liveness checks are completed.</span>
+            </div>
+          </div>
+
+          <p>These controls help verify that the person presenting the identity document is physically present during onboarding.</p>
+          <p>However, biometrics alone do not prove that the claimed identity is genuine.</p>
+          <p>According to FATF, digital identity systems should be assessed based on the reliability of the identity proofing and verification processes, including whether identity attributes are independently validated against trusted sources.</p>
+          <p>This is particularly important in cross-border onboarding, where institutions may have limited familiarity with foreign identity documents and limited access to local verification mechanisms.</p>
+        </section>
+
+        <!-- Why Cross-Border Identity Verification Is Different -->
+        <section id="s-cross-border" class="mt-14">
+          <h2 class="font-display font-bold text-2xl md:text-3xl tracking-tight">Why Cross-Border Identity Verification Is Different</h2>
+          <p>Domestic identity verification often benefits from:</p>
+          <ul class="mt-5 grid sm:grid-cols-3 gap-3">
+            <li class="bg-white border border-ink/10 rounded-xl p-4 flex gap-3 items-center"><i class="fa-solid fa-id-card text-jade"></i><span class="text-sm font-medium text-ink/85">familiarity with local identity documents</span></li>
+            <li class="bg-white border border-ink/10 rounded-xl p-4 flex gap-3 items-center"><i class="fa-solid fa-database text-jade"></i><span class="text-sm font-medium text-ink/85">access to domestic databases</span></li>
+            <li class="bg-white border border-ink/10 rounded-xl p-4 flex gap-3 items-center"><i class="fa-solid fa-landmark text-jade"></i><span class="text-sm font-medium text-ink/85">established regulatory frameworks</span></li>
+          </ul>
+          <p>Cross-border onboarding is more complex because institutions must assess identities issued by foreign authorities and often operate with fewer verification tools.</p>
+          <p>FATF's Digital Identity Guidance highlights the importance of identity proofing processes that validate identity evidence and attributes through reliable and independent sources.</p>
+          <p>As a result, institutions are increasingly looking beyond facial biometrics toward identity corroboration.</p>
+        </section>
+
+        <!-- A Five-Factor Verification Framework for China KYC -->
+        <section id="s-five-factor" class="mt-14">
+          <h2 class="font-display font-bold text-2xl md:text-3xl tracking-tight">A Five-Factor Verification Framework for China KYC</h2>
+          <p>For Chinese customer onboarding, institutions often seek to verify multiple identity elements rather than relying solely on facial recognition.</p>
+          <p>A practical framework includes:</p>
+
+          <div class="mt-8 space-y-6">
+            <!-- 1. Name Verification -->
+            <div class="bg-white border border-ink/10 rounded-2xl p-6 md:p-7 flex gap-5">
+              <div class="shrink-0 w-11 h-11 rounded-full bg-seal text-white font-display font-bold flex items-center justify-center">1</div>
+              <div class="min-w-0 flex-1">
+                <h3 class="font-display font-bold text-xl">Name Verification</h3>
+                <p class="!mt-2">The customer's legal name is compared against authoritative records.</p>
+                <div class="mt-4 bg-paper rounded-xl p-4 border border-ink/5">
+                  <div class="text-xs font-semibold uppercase tracking-wider text-ink/50 mb-2">Purpose:</div>
+                  <ul class="space-y-1.5 text-sm text-ink/80">
+                    <li class="flex gap-2.5 items-center"><i class="fa-solid fa-check text-jade text-xs"></i><span>Confirm the customer's identity exists.</span></li>
+                    <li class="flex gap-2.5 items-center"><i class="fa-solid fa-check text-jade text-xs"></i><span>Detect obvious fabrication.</span></li>
+                    <li class="flex gap-2.5 items-center"><i class="fa-solid fa-check text-jade text-xs"></i><span>Support customer due diligence.</span></li>
+                  </ul>
+                </div>
+                <p class="!mt-3 text-sm">This aligns with FATF's emphasis on collecting and validating identity attributes as part of identity proofing.</p>
+              </div>
+            </div>
+
+            <!-- 2. National ID Number Verification -->
+            <div class="bg-white border border-ink/10 rounded-2xl p-6 md:p-7 flex gap-5">
+              <div class="shrink-0 w-11 h-11 rounded-full bg-jade text-white font-display font-bold flex items-center justify-center">2</div>
+              <div class="min-w-0 flex-1">
+                <h3 class="font-display font-bold text-xl">National ID Number Verification</h3>
+                <p class="!mt-2">The customer's national identification number is validated.</p>
+                <div class="mt-4 bg-paper rounded-xl p-4 border border-ink/5">
+                  <div class="text-xs font-semibold uppercase tracking-wider text-ink/50 mb-2">Purpose:</div>
+                  <ul class="space-y-1.5 text-sm text-ink/80">
+                    <li class="flex gap-2.5 items-center"><i class="fa-solid fa-check text-jade text-xs"></i><span>Confirm that the identity number is valid.</span></li>
+                    <li class="flex gap-2.5 items-center"><i class="fa-solid fa-check text-jade text-xs"></i><span>Confirm consistency between the claimed identity and government-issued credentials.</span></li>
+                    <li class="flex gap-2.5 items-center"><i class="fa-solid fa-check text-jade text-xs"></i><span>Detect altered or fabricated identity evidence.</span></li>
+                  </ul>
+                </div>
+                <p class="!mt-3 text-sm">Identity validation against authoritative sources is a key element of digital identity assurance described by FATF.</p>
+              </div>
+            </div>
+
+            <!-- 3. Facial Recognition and Liveness Detection -->
+            <div class="bg-white border border-ink/10 rounded-2xl p-6 md:p-7 flex gap-5">
+              <div class="shrink-0 w-11 h-11 rounded-full bg-amber text-white font-display font-bold flex items-center justify-center">3</div>
+              <div class="min-w-0 flex-1">
+                <h3 class="font-display font-bold text-xl">Facial Recognition and Liveness Detection</h3>
+                <p class="!mt-2">Biometric verification remains an important control.</p>
+                <div class="mt-4 bg-paper rounded-xl p-4 border border-ink/5">
+                  <div class="text-xs font-semibold uppercase tracking-wider text-ink/50 mb-2">Purpose:</div>
+                  <ul class="space-y-1.5 text-sm text-ink/80">
+                    <li class="flex gap-2.5 items-center"><i class="fa-solid fa-check text-jade text-xs"></i><span>Confirm that the customer is physically present.</span></li>
+                    <li class="flex gap-2.5 items-center"><i class="fa-solid fa-check text-jade text-xs"></i><span>Detect presentation attacks.</span></li>
+                    <li class="flex gap-2.5 items-center"><i class="fa-solid fa-check text-jade text-xs"></i><span>Reduce basic impersonation risks.</span></li>
+                  </ul>
+                </div>
+                <p class="!mt-3 text-sm">However, facial verification should be viewed as one control rather than the sole source of trust.</p>
+                <p class="!mt-2 text-sm">The HKMA has publicly stated that banks face evolving fraud risks posed by deepfake technology and that deepfake attacks increasingly target identity verification solutions.</p>
+              </div>
+            </div>
+
+            <!-- 4. Mobile Number Verification -->
+            <div class="bg-white border border-ink/10 rounded-2xl p-6 md:p-7 flex gap-5">
+              <div class="shrink-0 w-11 h-11 rounded-full bg-ink text-paper font-display font-bold flex items-center justify-center">4</div>
+              <div class="min-w-0 flex-1">
+                <h3 class="font-display font-bold text-xl">Mobile Number Verification</h3>
+                <p class="!mt-2">The customer's mobile number is independently validated.</p>
+                <div class="mt-4 bg-paper rounded-xl p-4 border border-ink/5">
+                  <div class="text-xs font-semibold uppercase tracking-wider text-ink/50 mb-2">Purpose:</div>
+                  <ul class="space-y-1.5 text-sm text-ink/80">
+                    <li class="flex gap-2.5 items-center"><i class="fa-solid fa-check text-jade text-xs"></i><span>Establish an additional layer of identity assurance.</span></li>
+                    <li class="flex gap-2.5 items-center"><i class="fa-solid fa-check text-jade text-xs"></i><span>Verify continuity between the customer's claimed identity and communication channels.</span></li>
+                    <li class="flex gap-2.5 items-center"><i class="fa-solid fa-check text-jade text-xs"></i><span>Increase confidence in the overall onboarding decision.</span></li>
+                  </ul>
+                </div>
+                <p class="!mt-3 text-sm">When combined with other factors, mobile verification provides separate evidence that is more difficult to fabricate consistently.</p>
+              </div>
+            </div>
+
+            <!-- 5. Bank Card or Bank Account Verification -->
+            <div class="bg-white border border-ink/10 rounded-2xl p-6 md:p-7 flex gap-5">
+              <div class="shrink-0 w-11 h-11 rounded-full bg-seal text-white font-display font-bold flex items-center justify-center">5</div>
+              <div class="min-w-0 flex-1">
+                <h3 class="font-display font-bold text-xl">Bank Card or Bank Account Verification</h3>
+                <p class="!mt-2">The customer's banking relationship is verified.</p>
+                <div class="mt-4 bg-paper rounded-xl p-4 border border-ink/5">
+                  <div class="text-xs font-semibold uppercase tracking-wider text-ink/50 mb-2">Purpose:</div>
+                  <ul class="space-y-1.5 text-sm text-ink/80">
+                    <li class="flex gap-2.5 items-center"><i class="fa-solid fa-check text-jade text-xs"></i><span>Establish an additional trusted data point.</span></li>
+                    <li class="flex gap-2.5 items-center"><i class="fa-solid fa-check text-jade text-xs"></i><span>Confirm consistency between identity and financial information.</span></li>
+                    <li class="flex gap-2.5 items-center"><i class="fa-solid fa-check text-jade text-xs"></i><span>Strengthen overall assurance.</span></li>
+                  </ul>
+                </div>
+                <p class="!mt-3 text-sm">This serves as another independent source of corroboration beyond the document and biometric presented during onboarding.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Why Authoritative Database Comparison Matters -->
+        <section id="s-authoritative" class="mt-14">
+          <h2 class="font-display font-bold text-2xl md:text-3xl tracking-tight">Why Authoritative Database Comparison Matters</h2>
+          <figure class="mt-6">
+            <img src="images/authoritative-database-comparison.jpg" alt="Comparison between traditional document-selfie eKYC and authoritative database verification across government, mobile, and banking records" class="w-full aspect-[16/9] object-cover rounded-2xl border border-ink/10" referrerpolicy="no-referrer">
+          </figure>
+          <p>The real distinction is not facial recognition versus databases.</p>
+          <p>The distinction is <b class="font-semibold text-ink">customer-provided evidence versus independently verified evidence</b>.</p>
+
+          <div class="mt-6 grid md:grid-cols-2 gap-5 items-start">
+            <!-- Traditional eKYC -->
+            <div class="bg-seal-soft/50 border border-seal/20 rounded-2xl p-6">
+              <div class="inline-flex items-center gap-2 bg-white text-seal text-xs font-semibold px-3 py-1 rounded-full mb-4 border border-seal/20">Traditional eKYC</div>
+              <div class="flex flex-col items-center text-sm font-display font-semibold text-ink space-y-2">
+                <div class="w-full bg-white border border-ink/10 rounded-xl py-2.5 px-4 text-center">Customer</div>
+                <i class="fa-solid fa-arrow-down text-seal text-xs"></i>
+                <div class="w-full bg-white border border-ink/10 rounded-xl py-2.5 px-4 text-center">Document</div>
+                <i class="fa-solid fa-arrow-down text-seal text-xs"></i>
+                <div class="w-full bg-white border border-ink/10 rounded-xl py-2.5 px-4 text-center">Face Match</div>
+                <i class="fa-solid fa-arrow-down text-seal text-xs"></i>
+                <div class="w-full bg-white border border-ink/10 rounded-xl py-2.5 px-4 text-center">Verification</div>
+              </div>
+            </div>
+
+            <!-- Authoritative eKYC -->
+            <div class="bg-jade-soft/60 border border-jade/25 rounded-2xl p-6">
+              <div class="inline-flex items-center gap-2 bg-jade text-white text-xs font-semibold px-3 py-1 rounded-full mb-4">Authoritative eKYC</div>
+              <div class="flex flex-col items-center text-sm font-display font-semibold text-ink space-y-2">
+                <div class="w-full bg-white border border-jade/25 rounded-xl py-2.5 px-4 text-center">Customer</div>
+                <i class="fa-solid fa-arrow-down text-jade text-xs"></i>
+                <div class="w-full bg-white border border-jade/25 rounded-xl py-2.5 px-4 text-center">Identity Document</div>
+                <i class="fa-solid fa-arrow-down text-jade text-xs"></i>
+                <div class="w-full bg-white border border-jade/25 rounded-xl py-2.5 px-4 text-center">Selfie Verification</div>
+                <i class="fa-solid fa-arrow-down text-jade text-xs"></i>
+                <div class="w-full bg-white border border-jade/25 rounded-xl py-2.5 px-4 text-center">Government Database Match</div>
+                <i class="fa-solid fa-arrow-down text-jade text-xs"></i>
+                <div class="w-full bg-white border border-jade/25 rounded-xl py-2.5 px-4 text-center">Mobile Database Match</div>
+                <i class="fa-solid fa-arrow-down text-jade text-xs"></i>
+                <div class="w-full bg-white border border-jade/25 rounded-xl py-2.5 px-4 text-center">Bank Verification</div>
+                <i class="fa-solid fa-arrow-down text-jade text-xs"></i>
+                <div class="w-full bg-jade text-white rounded-xl py-2.5 px-4 text-center">Approval</div>
+              </div>
+            </div>
+          </div>
+
+          <p>FATF's Digital Identity Guidance describes identity proofing as involving the collection, validation and verification of identity evidence and attributes. It notes that reliable digital identity systems depend on the strength of these processes and the underlying sources used to validate identity information.</p>
+          <p>In practice, authoritative database comparison helps answer a more important question than:</p>
+
+          <div class="mt-6 grid sm:grid-cols-2 gap-4">
+            <div class="bg-white border border-ink/10 rounded-2xl p-5">
+              <div class="text-xs font-semibold uppercase tracking-wider text-ink/45 mb-2">Conventional question</div>
+              <p class="!mt-0 font-display font-semibold text-lg leading-snug !text-ink/75">“Does this face match this document?”</p>
+            </div>
+            <div class="bg-jade-soft border border-jade/25 rounded-2xl p-5">
+              <div class="text-xs font-semibold uppercase tracking-wider text-jade mb-2">Authoritative question</div>
+              <p class="!mt-0 font-display font-semibold text-lg leading-snug !text-ink">“Do independent trusted systems agree that this person exists?”</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Lessons from Hong Kong's Response to Deepfake Risks -->
+        <section id="s-hkma" class="mt-14">
+          <h2 class="font-display font-bold text-2xl md:text-3xl tracking-tight">Lessons from Hong Kong's Response to Deepfake Risks</h2>
+          <p>Hong Kong has publicly acknowledged the growing threat posed by deepfake-enabled fraud.</p>
+          <p>In August 2025, the HKMA stated that it had been closely monitoring fraud risks associated with deepfake technology and noted that such attacks increasingly target the identity verification solutions used by banks. The HKMA also encouraged authorised institutions to strengthen their deepfake detection capabilities.</p>
+          <p>Separately, the HKMA's AML/CFT guidance page confirms that remote onboarding remains an active regulatory focus, including publication of a circular on “Remote onboarding of individual customers” dated 3 September 2026.</p>
+          <p>Together, these developments point to a broader trend:</p>
+          <div class="mt-6 bg-seal-soft border-l-4 border-seal rounded-r-2xl p-6 flex gap-4">
+            <i class="fa-solid fa-landmark text-seal text-xl mt-1"></i>
+            <p class="!mt-0 font-display font-semibold text-lg leading-snug !text-ink">Regulators are not abandoning digital onboarding. They are increasingly focused on the quality and reliability of identity assurance.</p>
+          </div>
+        </section>
+
+        <!-- Implications for Compliance Professionals -->
+        <section id="s-implications" class="mt-14">
+          <h2 class="font-display font-bold text-2xl md:text-3xl tracking-tight">Implications for Compliance Professionals</h2>
+          <div class="mt-6 space-y-4">
+            <div class="bg-white border border-ink/10 rounded-2xl p-6 flex gap-5">
+              <div class="shrink-0 w-12 h-12 rounded-xl bg-seal-soft text-seal flex items-center justify-center"><i class="fa-solid fa-building-columns text-lg"></i></div>
+              <div>
+                <h3 class="font-display font-semibold text-lg">Banks</h3>
+                <p class="!mt-1 text-sm">Identity verification programmes should be evaluated based on the strength of the underlying identity proofing process, not just facial matching performance.</p>
+              </div>
+            </div>
+            <div class="bg-white border border-ink/10 rounded-2xl p-6 flex gap-5">
+              <div class="shrink-0 w-12 h-12 rounded-xl bg-seal-soft text-seal flex items-center justify-center"><i class="fa-solid fa-mobile-retro text-lg"></i></div>
+              <div>
+                <h3 class="font-display font-semibold text-lg">Fintechs</h3>
+                <p class="!mt-1 text-sm">Remote-first onboarding models may benefit from incorporating independent identity validation sources alongside biometric checks.</p>
+              </div>
+            </div>
+            <div class="bg-white border border-ink/10 rounded-2xl p-6 flex gap-5">
+              <div class="shrink-0 w-12 h-12 rounded-xl bg-jade-soft text-jade flex items-center justify-center"><i class="fa-solid fa-clipboard-check text-lg"></i></div>
+              <div>
+                <h3 class="font-display font-semibold text-lg">Compliance Officers</h3>
+                <p class="!mt-1 text-sm">Customer due diligence frameworks should demonstrate that customer identities are verified using reliable and independent sources consistent with FATF principles.</p>
+              </div>
+            </div>
+            <div class="bg-white border border-ink/10 rounded-2xl p-6 flex gap-5">
+              <div class="shrink-0 w-12 h-12 rounded-xl bg-jade-soft text-jade flex items-center justify-center"><i class="fa-solid fa-briefcase text-lg"></i></div>
+              <div>
+                <h3 class="font-display font-semibold text-lg">Company Secretaries</h3>
+                <p class="!mt-1 text-sm">The same concepts apply to director verification, authorised signatory verification and beneficial ownership validation.</p>
+              </div>
+            </div>
+            <div class="bg-white border border-ink/10 rounded-2xl p-6 flex gap-5">
+              <div class="shrink-0 w-12 h-12 rounded-xl bg-amber-soft text-amber flex items-center justify-center"><i class="fa-solid fa-scale-balanced text-lg"></i></div>
+              <div>
+                <h3 class="font-display font-semibold text-lg">Lawyers</h3>
+                <p class="!mt-1 text-sm">Institutions may increasingly need to show that their onboarding controls remain effective even as AI-generated impersonation techniques become more sophisticated.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Conclusion -->
+        <section id="s-conclusion" class="mt-14">
+          <h2 class="font-display font-bold text-2xl md:text-3xl tracking-tight">Conclusion</h2>
+          <p>The future of cross-border identity verification is not simply better facial recognition.</p>
+          <p>The FATF's Digital Identity Guidance emphasises reliable and independent identity proofing, while the HKMA has highlighted the growing threat that deepfakes pose to banking identity verification systems.</p>
+          <p>For China-focused onboarding programmes, a five-factor verification framework comprising:</p>
+          <ul class="mt-5 grid sm:grid-cols-2 gap-3">
+            <li class="bg-white border border-ink/10 rounded-xl p-4 flex gap-3 items-center"><i class="fa-solid fa-signature text-seal"></i><span class="text-sm font-medium text-ink/85">Name verification</span></li>
+            <li class="bg-white border border-ink/10 rounded-xl p-4 flex gap-3 items-center"><i class="fa-solid fa-id-card text-seal"></i><span class="text-sm font-medium text-ink/85">ID number verification</span></li>
+            <li class="bg-white border border-ink/10 rounded-xl p-4 flex gap-3 items-center"><i class="fa-solid fa-user-check text-seal"></i><span class="text-sm font-medium text-ink/85">Facial recognition and liveness detection</span></li>
+            <li class="bg-white border border-ink/10 rounded-xl p-4 flex gap-3 items-center"><i class="fa-solid fa-mobile-screen text-seal"></i><span class="text-sm font-medium text-ink/85">Mobile number verification</span></li>
+            <li class="bg-white border border-ink/10 rounded-xl p-4 flex gap-3 items-center sm:col-span-2"><i class="fa-solid fa-credit-card text-seal"></i><span class="text-sm font-medium text-ink/85">Bank card number verification</span></li>
+          </ul>
+          <p>can provide stronger identity assurance than biometrics alone.</p>
+          <p>The core objective is no longer merely matching a face to a document. It is establishing that the customer's identity can be corroborated across multiple independent and trusted sources.</p>
+        </section>
+
+        <!-- CTA -->
+        <section id="article-cta" class="relative overflow-hidden mt-14 bg-ink bg-grid-dark rounded-3xl p-8 md:p-10">
+          <div class="absolute -top-20 -right-20 w-64 h-64 rounded-full bg-seal/30 blur-3xl"></div>
+          <div class="relative">
+            <h2 class="font-display font-bold text-2xl md:text-3xl text-paper tracking-tight">Strengthen cross-border identity verification with authoritative data</h2>
+            <p class="!mt-4 !text-paper/65">Info Data helps banks, fintechs, compliance officers, company secretaries and legal teams verify Chinese individuals using independent, authoritative China KYC checks.</p>
+            <div class="mt-7 flex flex-wrap items-center gap-4">
+              <a href="https://infodata.my/demo" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-seal hover:bg-seal-dark text-white font-semibold px-7 py-3.5 rounded-full transition-colors">Book a Demo <i class="fa-solid fa-arrow-up-right-from-square text-sm"></i></a>
+              <a href="../blog.html" class="text-paper/70 hover:text-paper text-sm font-medium"><i class="fa-solid fa-arrow-left mr-2 text-xs"></i>Back to all articles</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Verified Sources -->
+        <section id="s-sources" class="mt-12 border-t border-ink/10 pt-8">
+          <h2 class="font-display font-semibold text-sm uppercase tracking-wider text-ink/50">Verified Sources</h2>
+          <ol class="mt-5 space-y-4 text-sm text-ink/75">
+            <li class="bg-white border border-ink/10 rounded-xl p-4">
+              <div class="font-display font-semibold text-ink">FATF</div>
+              <div class="mt-1">Guidance on Digital Identity (March 2020)</div>
+              <a href="https://fatf-gafi.org/content/dam/fatf/documents/recommendations/pdfs/Guidance-on-Digital-Identity.pdf" target="_blank" rel="noopener" class="mt-1 inline-block text-seal underline underline-offset-4 break-all">https://fatf-gafi.org/content/dam/fatf/documents/recommendations/pdfs/Guidance-on-Digital-Identity.pdf</a>
+            </li>
+            <li class="bg-white border border-ink/10 rounded-xl p-4">
+              <div class="font-display font-semibold text-ink">FATF</div>
+              <div class="mt-1">Appendix A: Description of a Basic Digital Identity System and its Participants</div>
+              <a href="https://www.fatf-gafi.org/content/dam/fatf/documents/recommendations/pdfs/Guidance-on-Digital-Identity-Appendice%20A.pdf" target="_blank" rel="noopener" class="mt-1 inline-block text-seal underline underline-offset-4 break-all">https://www.fatf-gafi.org/content/dam/fatf/documents/recommendations/pdfs/Guidance-on-Digital-Identity-Appendice%20A.pdf</a>
+            </li>
+            <li class="bg-white border border-ink/10 rounded-xl p-4">
+              <div class="font-display font-semibold text-ink">HKMA</div>
+              <div class="mt-1">AML/CFT Circulars and Guidance Papers</div>
+              <a href="https://www.hkma.gov.hk/eng/key-functions/banking/anti-money-laundering-and-counter-financing-of-terrorism/guidance-papers-circulars/" target="_blank" rel="noopener" class="mt-1 inline-block text-seal underline underline-offset-4 break-all">https://www.hkma.gov.hk/eng/key-functions/banking/anti-money-laundering-and-counter-financing-of-terrorism/guidance-papers-circulars/</a>
+            </li>
+            <li class="bg-white border border-ink/10 rounded-xl p-4">
+              <div class="font-display font-semibold text-ink">HKMA</div>
+              <div class="mt-1">E-Banking Security ABCD (25 August 2025)</div>
+              <a href="https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20250825-1-EN/20250825-1-EN.pdf" target="_blank" rel="noopener" class="mt-1 inline-block text-seal underline underline-offset-4 break-all">https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20250825-1-EN/20250825-1-EN.pdf</a>
+            </li>
+          </ol>
+        </section>
+
+        <!-- Disclaimer -->
+        <section id="s-disclaimer" class="mt-10 border-t border-ink/10 pt-8">
+          <div class="bg-paper-dark/80 border border-ink/10 rounded-2xl p-6 flex gap-4 items-start">
+            <i class="fa-solid fa-circle-info text-ink/50 mt-1 shrink-0"></i>
+            <div class="text-xs text-ink/65 leading-relaxed space-y-2">
+              <div class="font-display font-semibold uppercase tracking-wider text-ink/70">Disclaimer</div>
+              <p class="!mt-0 text-xs !text-ink/65 leading-relaxed">This article is provided for general informational and educational purposes only and does not constitute legal, regulatory, risk, or compliance advice. Reading or relying on this content does not create any advisory or professional relationship with ChinaKYC.my or Info Data.</p><br/>
+              <p class="!mt-0 text-xs !text-ink/65 leading-relaxed">Regulatory requirements, FATF recommendations, HKMA circulars, and cross-border AML/CFT obligations vary by jurisdiction and are subject to change. Organisations should conduct their own independent assessment, consult qualified legal or compliance professionals, and refer directly to official regulatory publications before making onboarding or policy decisions.</p><br/>
+              <p class="!mt-0 text-xs !text-ink/65 leading-relaxed">While reasonable care has been taken in preparing this material, ChinaKYC.my and Info Data make no representations or warranties express or implied regarding the completeness, accuracy, currency, or suitability of this information or any linked third-party sources, and accept no liability for any loss, damage, or regulatory outcome arising from reliance on this article. Verification availability, scope, and outcomes depend on authorised data access, applicable laws, and customer consent, and no single verification method guarantees the prevention of all fraud or deepfake risks.</p>
+            </div>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer id="footer" class="bg-ink text-paper">
+    <div class="max-w-7xl mx-auto px-6 pt-16 pb-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-10 mb-12">
+        <div class="col-span-2">
+          <a href="https://chinakyc.my/" aria-label="ChinaKYC.my" class="inline-flex mb-4"><img src="../images/logo.png" alt="ChinaKYC.my" class="h-14 w-auto rounded-xl bg-white px-3" referrerpolicy="no-referrer"></a>
+          <p class="text-sm text-paper/55 max-w-md">China KYC and China KYB verification for financial institutions and regulated organisations. A service by <a href="https://infodata.my" target="_blank" rel="noopener" class="text-paper underline underline-offset-4 decoration-seal">Info Data</a>.</p>
+        </div>
+        <div>
+          <h4 class="font-display font-semibold mb-4">Solutions</h4>
+          <ul class="space-y-2 text-sm text-paper/55">
+            <li><a href="https://infodata.my/kyc-solution" target="_blank" rel="noopener" class="hover:text-seal">China KYC</a></li>
+            <li><a href="https://infodata.my/kyb-solution" target="_blank" rel="noopener" class="hover:text-seal">China KYB</a></li>
+            <li><a href="../blog.html" class="hover:text-seal">Blog</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-display font-semibold mb-4">Info Data</h4>
+          <ul class="space-y-2 text-sm text-paper/55">
+            <li><a href="https://infodata.my/about" target="_blank" rel="noopener" class="hover:text-seal">About Info Data</a></li>
+            <li><a href="https://infodata.my/demo" target="_blank" rel="noopener" class="hover:text-seal">Book a Demo</a></li>
+            <li><a href="https://infodata.my/contact" target="_blank" rel="noopener" class="hover:text-seal">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-2 text-xs text-paper/40">
+        <p>© 2026 ChinaKYC.my · Powered by Info Data. All rights reserved.</p>
+        <p>China KYC · China KYB · Cross-border verification</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
